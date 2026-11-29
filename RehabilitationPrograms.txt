@@ -1,0 +1,6 @@
+English class,5,basic english understanding
+math class,3,math lesson
+biology class,10,biology lesson
+computer class , 12, basic computer prograam
+
+

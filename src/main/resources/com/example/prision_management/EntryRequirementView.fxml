@@ -5,7 +5,7 @@
 <?import javafx.scene.layout.AnchorPane?>
 <?import javafx.scene.text.Text?>
 
-<AnchorPane prefHeight="533.0" prefWidth="739.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.prision_management.Visitor.EntryRequirementViewController">
+<AnchorPane prefHeight="533.0" prefWidth="739.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.prision_management.EntryRequirementViewController">
    <children>
       <TextArea fx:id="EntryRequirementYourInformationTextArea" layoutX="234.0" layoutY="9.0" prefHeight="203.0" prefWidth="491.0" />
       <Button layoutX="310.0" layoutY="241.0" mnemonicParsing="false" onAction="#handleEntryRequirementViewRequirementButton" text="View Requirement" />

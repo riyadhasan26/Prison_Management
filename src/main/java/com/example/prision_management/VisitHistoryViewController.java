@@ -1,6 +1,5 @@
-package com.example.prision_management.Visitor;
+package com.example.prision_management;
 
-import com.example.prision_management.VisitHistory;
 import javafx.scene.control.*;
 import javafx.scene.control.cell.PropertyValueFactory;
 

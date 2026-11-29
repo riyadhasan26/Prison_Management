@@ -1,6 +1,4 @@
-package com.example.prision_management.Users;
-
-import com.example.prision_management.User;
+package com.example.prision_management;
 
 public class RehabilitationOfficer extends User {
     private String employeeId;

@@ -1,4 +1,4 @@
-package com.example.prision_management.Rehabilitation_Officer;
+package com.example.prision_management;
 
 import javafx.scene.control.*;
 

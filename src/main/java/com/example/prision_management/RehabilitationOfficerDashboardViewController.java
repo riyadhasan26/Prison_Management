@@ -1,7 +1,5 @@
-package com.example.prision_management.Rehabilitation_Officer;
+package com.example.prision_management;
 
-import com.example.prision_management.HelloApplication;
-import javafx.application.Application;
 import javafx.fxml.FXMLLoader;
 import javafx.scene.Scene;
 import javafx.scene.control.Alert;

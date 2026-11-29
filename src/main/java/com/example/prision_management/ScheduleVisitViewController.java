@@ -1,6 +1,5 @@
-package com.example.prision_management.Visitor;
+package com.example.prision_management;
 
-import com.example.prision_management.VisitSchedule;
 import javafx.scene.control.*;
 
 import java.io.File;

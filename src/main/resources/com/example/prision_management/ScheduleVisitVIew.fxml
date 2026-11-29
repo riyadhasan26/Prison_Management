@@ -7,7 +7,7 @@
 <?import javafx.scene.layout.AnchorPane?>
 <?import javafx.scene.text.Text?>
 
-<AnchorPane prefHeight="506.0" prefWidth="760.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.prision_management.Visitor.ScheduleVisitViewController">
+<AnchorPane prefHeight="506.0" prefWidth="760.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.prision_management.ScheduleVisitViewController">
    <children>
       <Button layoutX="348.0" layoutY="368.0" mnemonicParsing="false" onAction="#handleScheduleButton" text="Schedule" />
       <DatePicker fx:id="ScheduleVisitVisitDateDatePicker" layoutX="37.0" layoutY="165.0" promptText="Visit Date" />

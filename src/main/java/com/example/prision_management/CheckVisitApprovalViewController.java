@@ -1,4 +1,4 @@
-package com.example.prision_management.Visitor;
+package com.example.prision_management;
 
 import javafx.scene.control.*;
 

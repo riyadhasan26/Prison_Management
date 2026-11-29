@@ -1,6 +1,5 @@
-package com.example.prision_management.Visitor;
+package com.example.prision_management;
 
-import com.example.prision_management.Users.Visitor;
 import javafx.scene.control.*;
 
 public class UpdateVisitorInfoViewController

@@ -1,7 +1,5 @@
-package com.example.prision_management.Visitor;
+package com.example.prision_management;
 
-import com.example.prision_management.VisitRequest;
-import com.example.prision_management.Users.Visitor;
 import javafx.scene.control.*;
 import java.io.FileWriter;
 import java.io.IOException;

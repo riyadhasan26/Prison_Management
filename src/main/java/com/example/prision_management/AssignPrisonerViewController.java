@@ -1,6 +1,5 @@
-package com.example.prision_management.Rehabilitation_Officer;
+package com.example.prision_management;
 
-import com.example.prision_management.ProgramAssignment;
 import javafx.scene.control.*;
 
 import java.time.LocalDate;

@@ -1,6 +1,8 @@
 package com.example.prision_management;
 
-public abstract class User implements Authenticatable {
+import java.io.Serializable;
+
+public abstract class User implements Authenticatable, Serializable {
 
     protected  String userID;
     protected  String password;
@@ -17,43 +19,35 @@ public abstract class User implements Authenticatable {
     }
 
     public void logout() {
-
         System.out.println(name + " logged out");
     }
 
 
     public String getUserID() {
-
         return userID;
     }
 
     public String getName() {
-
         return name;
     }
 
     public void setName(String name) {
-
         this.name = name;
     }
 
     public String getPassword() {
-
         return password;
     }
 
     public void setPassword(String password) {
-
         this.password = password;
     }
 
     public String getContact() {
-
         return contact;
     }
 
     public void setContact(String contact) {
-
         this.contact = contact;
     }
 
